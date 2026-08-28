@@ -1,0 +1,30 @@
+{
+  "name": "create-skill-md",
+  "version": "0.1.0",
+  "description": "Scaffold a Claude Agent Skill (SKILL.md + bundled resources) in seconds.",
+  "type": "module",
+  "bin": {
+    "create-skill-md": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.3.0"
+  },
+  "keywords": [
+    "claude",
+    "agent-skills",
+    "skill",
+    "scaffold",
+    "generator",
+    "cli"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}
